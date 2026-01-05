@@ -1,0 +1,13 @@
+# Ignore build outputs
+bin/
+obj/
+publish/
+
+# Visual Studio settings
+.vs/
+*.user
+*.suo
+
+# OS junk
+Thumbs.db
+.DS_Store
